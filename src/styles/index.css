@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .btn-luxury {
+    @apply px-8 py-3 bg-luxe-gold text-luxe-black font-semibold rounded-sm transition-all duration-300 hover:shadow-lg hover:shadow-luxe-gold/50 uppercase tracking-wide;
+  }
+
+  .btn-dark {
+    @apply px-8 py-3 bg-luxe-black text-luxe-gold font-semibold rounded-sm border border-luxe-gold transition-all duration-300 hover:bg-luxe-gold hover:text-luxe-black uppercase tracking-wide;
+  }
+
+  .section-title {
+    @apply text-4xl md:text-5xl font-serif font-bold text-white mb-4;
+  }
+
+  .section-subtitle {
+    @apply text-lg text-luxe-light opacity-80;
+  }
+
+  .product-card {
+    @apply bg-luxe-dark rounded-sm overflow-hidden transition-all duration-300 hover:transform hover:scale-105;
+  }
+
+  .luxury-text-gradient {
+    @apply bg-gradient-to-r from-luxe-gold to-yellow-400 bg-clip-text text-transparent;
+  }
+}
+
+* {
+  font-family: 'Inter', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-luxe-black text-luxe-light;
+}
